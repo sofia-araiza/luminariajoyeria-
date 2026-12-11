@@ -1,0 +1,28 @@
+{
+
+    color:rgb(91,75, 27);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: bisque;
+}
+header { 
+    background-color: #F2D6BD;
+    padding: 20px;
+    border-bottom: 2px solid #ef7509
+}
+h1 nav {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #D32F2F;
+    font-size: 1rem;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+h4{
+    font-family: "Playfair Display", serif;
+    color: rgb(199, 81, 27);
+    border-bottom:  3px solid #241111
+
+}

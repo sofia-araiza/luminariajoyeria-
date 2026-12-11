@@ -1,0 +1,368 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Menú Principal | Luminaria Joyería</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #f8f5ef;
+            color: #4d4035;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #e8dccb;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1 {
+            color: #92764e;
+            font-family: 'Playfair Display', serif;
+            font-size: 38px;
+        }
+
+        nav {
+            background-color: #92764e;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        section {
+            background-color: white;
+            margin: 25px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ddd;
+            text-align: center;
+        }
+
+        h2 {
+            color: #92764e;
+            font-family: 'Playfair Display', serif;
+        }
+
+        #coleccion1, #coleccion2, #coleccion3 {
+            display: inline-block;
+            width: 270px;
+            margin: 15px;
+            padding: 15px;
+            background-color: #f8f5ef;
+            border-radius: 10px;
+            vertical-align: top;
+        }
+
+        img {
+            width: 250px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        button {
+            background-color: #92764e;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            margin: 8px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #6f5939;
+        }
+
+        input {
+            padding: 10px;
+            margin: 10px;
+            border: 1px solid #c9b99f;
+            border-radius: 5px;
+        }
+
+        #listaFavoritos {
+            background-color: #f8f5ef;
+            padding: 15px;
+            border-radius: 8px;
+            min-height: 30px;
+        }
+
+        table {
+            width: 80%;
+            margin: auto;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #c9b99f;
+            padding: 12px;
+        }
+
+        th {
+            background-color: #e8dccb;
+        }
+
+        footer {
+            background-color: #92764e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media screen and (max-width: 600px) {
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+
+            section {
+                margin: 10px;
+                padding: 15px;
+            }
+
+            table {
+                width: 100%;
+            }
+
+            #coleccion1, #coleccion2, #coleccion3 {
+                width: 85%;
+            }
+
+            img {
+                .galeria {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.galeria img {
+    width: 30%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+@media screen and (max-width: 600px) {
+    .galeria img {
+        width: 85%;
+        height: 250px;
+    }
+}
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+        <h1>Luminaria Joyería</h1>
+        <p>Elegancia que ilumina cada momento</p>
+    </header>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="menu principal .html">Menú principal</a>
+        <a href="todas las joyas .html">Todas las joyas</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+
+    <!-- BUSCADOR -->
+    <section>
+        <h2>Buscar colecciones</h2>
+
+        <input type="text" id="buscador" placeholder="Escribe una colección">
+
+        <button onclick="buscarColeccion()">Buscar</button>
+        <button onclick="mostrarColecciones()">Mostrar todas</button>
+    </section>
+
+    <!-- COLECCIONES -->
+    <section>
+        <h2>Nuestras colecciones</h2>
+
+        <ul style="list-style: none; padding: 0;">
+
+            <li id="coleccion1">
+                <img src="pulsera charms.webp" alt="Edición Dorada">
+                <h3>Edición Dorada</h3>
+                <p>Joyas elegantes con detalles dorados para destacar en cualquier ocasión.</p>
+
+                <button onclick="agregarFavorito('Edición Dorada')">
+                    Agregar a favoritos
+                </button>
+            </li>
+
+            <li id="coleccion2">
+                <img src="anillo aurora.webp" alt="Clásicos en Plata">
+                <h3>Clásicos en Plata</h3>
+                <p>Diseños delicados y atemporales que combinan con tu estilo.</p>
+
+                <button onclick="agregarFavorito('Clásicos en Plata')">
+                    Agregar a favoritos
+                </button>
+            </li>
+
+            <li id="coleccion3">
+                <img src="collar pandora.webp" alt="Regalos Especiales">
+                <h3>Regalos Especiales</h3>
+                <p>Encuentra el detalle perfecto para sorprender a alguien especial.</p>
+
+                <button onclick="agregarFavorito('Regalos Especiales')">
+                    Agregar a favoritos
+                </button>
+            </li>
+
+        </ul>
+    </section>
+
+    <!-- FAVORITOS -->
+    <section>
+        <h2>Mis favoritos</h2>
+
+        <div id="listaFavoritos">
+            Aquí aparecerán tus colecciones favoritas.
+        </div>
+
+        <button onclick="vaciarFavoritos()">Vaciar favoritos</button>
+    </section>
+
+    <!-- BENEFICIOS -->
+    <section>
+        <h2>¿Por qué elegir Luminaria?</h2>
+
+        <p>Presentación especial en cada compra.</p>
+        <p>Piezas revisadas cuidadosamente.</p>
+        <p>Diseños elegantes para cada ocasión.</p>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section>
+        <h2>Nuestros servicios</h2>
+
+        <table>
+            <tr>
+                <th>Servicio</th>
+                <th>Descripción</th>
+            </tr>
+
+            <tr>
+                <td>Empaque de regalo</td>
+                <td>Presentación especial para tus compras.</td>
+            </tr>
+
+            <tr>
+                <td>Limpieza de joyería</td>
+                <td>Cuidado para mantener tus piezas en buen estado.</td>
+            </tr>
+
+            <tr>
+                <td>Pedidos especiales</td>
+                <td>Solicita diseños y piezas especiales.</td>
+            </tr>
+        </table>
+
+        <button onclick="solicitarPedido()">Solicitar información</button>
+    </section>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>© 2026 Luminaria Joyería. Todos los derechos reservados.</p>
+        <p>Elegancia que ilumina cada momento.</p>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        var listaFavoritos = "";
+
+        // BUSCAR COLECCIONES
+        function buscarColeccion() {
+
+            var nombre = document.getElementById("buscador").value.toLowerCase();
+
+            document.getElementById("coleccion1").style.display = "none";
+            document.getElementById("coleccion2").style.display = "none";
+            document.getElementById("coleccion3").style.display = "none";
+
+            if (nombre == "") {
+                alert("Escribe el nombre de una colección.");
+            }
+            else if ("edición dorada".indexOf(nombre) != -1) {
+                document.getElementById("coleccion1").style.display = "inline-block";
+            }
+            else if ("clásicos en plata".indexOf(nombre) != -1) {
+                document.getElementById("coleccion2").style.display = "inline-block";
+            }
+            else if ("regalos especiales".indexOf(nombre) != -1) {
+                document.getElementById("coleccion3").style.display = "inline-block";
+            }
+            else {
+                alert("No se encontró ninguna colección.");
+                mostrarColecciones();
+            }
+        }
+
+        // MOSTRAR TODAS LAS COLECCIONES
+        function mostrarColecciones() {
+
+            document.getElementById("coleccion1").style.display = "inline-block";
+            document.getElementById("coleccion2").style.display = "inline-block";
+            document.getElementById("coleccion3").style.display = "inline-block";
+
+            document.getElementById("buscador").value = "";
+        }
+
+        // AGREGAR FAVORITOS
+        function agregarFavorito(nombre) {
+
+            listaFavoritos = listaFavoritos + "<p>" + nombre + "</p>";
+
+            document.getElementById("listaFavoritos").innerHTML = listaFavoritos;
+
+            alert("Colección agregada a favoritos.");
+        }
+
+        // VACIAR FAVORITOS
+        function vaciarFavoritos() {
+
+            listaFavoritos = "";
+
+            document.getElementById("listaFavoritos").innerHTML =
+                "Aquí aparecerán tus colecciones favoritas.";
+
+            alert("Se eliminaron tus favoritos.");
+        }
+
+        // SOLICITAR PEDIDO
+        function solicitarPedido() {
+
+            alert("Gracias por tu interés. Pronto podrás solicitar información sobre nuestros servicios.");
+        }
+
+    </script>
+
+</body>
+</html>

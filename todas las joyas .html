@@ -1,0 +1,554 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Todas las Joyas | Luminaria Joyería</title>
+
+    <meta name="description" content="Catálogo completo de pulseras, anillos, collares, aretes y piezas especiales de Luminaria Joyería.">
+
+    <meta name="keywords" content="joyería, pulseras, anillos, collares, aretes, oro, plata">
+
+    <meta name="author" content="Luminaria Joyería">
+
+    <link rel="stylesheet" href="estilos.css">
+
+    <style>
+        /* ICONO DEL CARRITO */
+
+        .icono-carrito {
+            position: fixed;
+            top: 20px;
+            right: 25px;
+            z-index: 1000;
+            background-color: #92764e;
+            color: white;
+            border: none;
+            border-radius: 50px;
+            padding: 12px 18px;
+            font-size: 22px;
+            cursor: pointer;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+        }
+
+        .icono-carrito:hover {
+            background-color: #6f5939;
+        }
+
+        .contador-carrito {
+            background-color: #ffffff;
+            color: #92764e;
+            border-radius: 50%;
+            padding: 3px 8px;
+            font-size: 14px;
+            font-weight: bold;
+            margin-left: 5px;
+        }
+
+        #carrito {
+            padding: 15px;
+        }
+
+        #carrito p {
+            margin: 10px 0;
+        }
+
+        #carrito button {
+            margin-left: 10px;
+            cursor: pointer;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        @media screen and (max-width: 600px) {
+            .icono-carrito {
+                top: 10px;
+                right: 10px;
+                padding: 9px 13px;
+                font-size: 18px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ICONO DEL CARRITO -->
+
+    <button class="icono-carrito" onclick="irAlCarrito()">
+        🛒
+        <span id="contador" class="contador-carrito">0</span>
+    </button>
+
+
+    <!-- ENCABEZADO -->
+
+    <header>
+
+        <h1>Luminaria Joyería</h1>
+
+        <p>Joyas que iluminan tu estilo y acompañan tus momentos especiales.</p>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="menu principal .html">Menú principal</a>
+            <a href="todas las joyas .html">Todas las joyas</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- CATÁLOGO DE PRODUCTOS -->
+
+        <section>
+
+            <h2>Nuestro catálogo de joyas</h2>
+
+            <p>Encuentra tu pieza favorita y agrega tus productos al carrito.</p>
+
+            <ul>
+
+                <li>
+
+                    <h3>Pulsera Brillo</h3>
+
+                    <img src="pulsera de brillos.webp"
+                    alt="Pulsera Brillo" width="300">
+
+                    <p>Material: Oro</p>
+                    <p>Precio: $900 MXN</p>
+
+                    <button onclick="agregarProducto('Pulsera Brillo', 900)">
+                        Agregar al carrito
+                    </button>
+
+                    <button onclick="comprarProducto('Pulsera Brillo', 900)">
+                        Comprar
+                    </button>
+
+                </li>
+
+
+                <li>
+
+                    <h3>Anillo Aurora</h3>
+
+                    <img src="anillo aurora.webp"
+                    alt="Anillo Aurora" width="300">
+
+                    <p>Material: Plata</p>
+                    <p>Precio: $300 MXN</p>
+
+                    <button onclick="agregarProducto('Anillo Aurora', 300)">
+                        Agregar al carrito
+                    </button>
+
+                    <button onclick="comprarProducto('Anillo Aurora', 300)">
+                        Comprar
+                    </button>
+
+                </li>
+
+
+                <li>
+
+                    <h3>Collar Luna</h3>
+
+                    <img src="collar luna.webp"
+                    alt="Collar Luna" width="300">
+
+                    <p>Material: Plata</p>
+                    <p>Precio: $1,300 MXN</p>
+
+                    <button onclick="agregarProducto('Collar Luna', 1300)">
+                        Agregar al carrito
+                    </button>
+
+                    <button onclick="comprarProducto('Collar Luna', 1300)">
+                        Comprar
+                    </button>
+
+                </li>
+
+
+                <li>
+
+                    <h3>Aretes Estrella</h3>
+
+                    <img src="aretes estrellas.webp"
+                    alt="Aretes Estrella" width="300">
+
+                    <p>Material: Plata</p>
+                    <p>Precio: $450 MXN</p>
+
+                    <button onclick="agregarProducto('Aretes Estrella', 450)">
+                        Agregar al carrito
+                    </button>
+
+                    <button onclick="comprarProducto('Aretes Estrella', 450)">
+                        Comprar
+                    </button>
+
+                </li>
+
+
+                <li>
+
+                    <h3>Pulsera con Dijes</h3>
+
+                    <img src="pandora.webp"
+                    alt="Pulsera con Dijes" width="300">
+
+                    <p>Material: Plata y oro</p>
+                    <p>Precio: $1,650 MXN</p>
+
+                    <button onclick="agregarProducto('Pulsera con Dijes', 1650)">
+                        Agregar al carrito
+                    </button>
+
+                    <button onclick="comprarProducto('Pulsera con Dijes', 1650)">
+                        Comprar
+                    </button>
+
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- CARRITO DE COMPRAS -->
+
+        <section id="seccionCarrito">
+
+            <h2>🛒 Mi carrito de compras</h2>
+
+            <p>Revisa los productos que seleccionaste.</p>
+
+            <div id="carrito">
+
+                <p>Tu carrito está vacío.</p>
+
+            </div>
+
+            <h3 id="total">Total: $0 MXN</h3>
+
+            <button onclick="vaciarCarrito()">
+                Vaciar carrito
+            </button>
+
+            <button onclick="finalizarCompra()">
+                Finalizar compra
+            </button>
+
+        </section>
+
+
+        <!-- HISTORIAL DE COMPRAS -->
+
+        <section>
+
+            <h2>Mis compras</h2>
+
+            <p>Consulta los productos que has comprado anteriormente.</p>
+
+            <div id="historial">
+
+                <p>Aún no tienes compras realizadas.</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- TABLA DE PRECIOS -->
+
+        <section>
+
+            <h2>Catálogo de precios</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Producto</th>
+                        <th>Material</th>
+                        <th>Precio</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Pulsera Brillo</td>
+                        <td>Oro</td>
+                        <td>$900 MXN</td>
+                    </tr>
+
+                    <tr>
+                        <td>Anillo Aurora</td>
+                        <td>Plata</td>
+                        <td>$300 MXN</td>
+                    </tr>
+
+                    <tr>
+                        <td>Collar Luna</td>
+                        <td>Plata</td>
+                        <td>$1,300 MXN</td>
+                    </tr>
+
+                    <tr>
+                        <td>Aretes Estrella</td>
+                        <td>Plata</td>
+                        <td>$450 MXN</td>
+                    </tr>
+
+                    <tr>
+                        <td>Pulsera con Dijes</td>
+                        <td>Plata y oro</td>
+                        <td>$1,650 MXN</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer>
+
+        <p>&copy; 2026 Luminaria Joyería. Todos los derechos reservados.</p>
+
+        <p>Gracias por elegirnos.</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        // Crear el carrito
+
+        var carrito = [];
+
+
+        // Ir directamente al carrito
+
+        function irAlCarrito() {
+
+            document.getElementById("seccionCarrito").scrollIntoView({
+                behavior: "smooth"
+            });
+
+        }
+
+
+        // Agregar productos al carrito
+
+        function agregarProducto(nombre, precio) {
+
+            carrito.push({
+                nombre: nombre,
+                precio: precio
+            });
+
+            mostrarCarrito();
+
+            alert("¡" + nombre + " se agregó a tu carrito!");
+
+        }
+
+
+        // Mostrar productos del carrito
+
+        function mostrarCarrito() {
+
+            var contenido = "";
+            var total = 0;
+
+            for (var i = 0; i < carrito.length; i++) {
+
+                contenido += "<p>" + carrito[i].nombre +
+                    " - $" + carrito[i].precio + " MXN " +
+                    '<button onclick="eliminarProducto(' + i + ')">Eliminar</button></p>';
+
+                total = total + carrito[i].precio;
+
+            }
+
+            if (carrito.length == 0) {
+
+                contenido = "<p>Tu carrito está vacío.</p>";
+
+            }
+
+            document.getElementById("carrito").innerHTML = contenido;
+
+            document.getElementById("total").innerHTML =
+                "Total: $" + total.toLocaleString("es-MX") + " MXN";
+
+            // Actualizar el número del icono
+
+            document.getElementById("contador").innerHTML =
+                carrito.length;
+
+        }
+
+
+        // Eliminar un producto del carrito
+
+        function eliminarProducto(posicion) {
+
+            carrito.splice(posicion, 1);
+
+            mostrarCarrito();
+
+        }
+
+
+        // Vaciar el carrito
+
+        function vaciarCarrito() {
+
+            if (carrito.length == 0) {
+
+                alert("Tu carrito ya está vacío.");
+
+            } else {
+
+                carrito = [];
+
+                mostrarCarrito();
+
+                alert("El carrito ha sido vaciado.");
+
+            }
+
+        }
+
+
+        // Guardar compras anteriores
+
+        function guardarCompra(productos) {
+
+            var historial = JSON.parse(localStorage.getItem("misCompras")) || [];
+
+            historial.push(productos);
+
+            localStorage.setItem("misCompras", JSON.stringify(historial));
+
+        }
+
+
+        // Finalizar compra
+
+        function finalizarCompra() {
+
+            if (carrito.length == 0) {
+
+                alert("Tu carrito está vacío.");
+
+            } else {
+
+                var compra = carrito.slice();
+
+                guardarCompra(compra);
+
+                alert("¡Gracias por comprar en Luminaria Joyería!");
+
+                carrito = [];
+
+                mostrarCarrito();
+
+                mostrarHistorial();
+
+            }
+
+        }
+
+
+        // Comprar directamente un producto
+
+        function comprarProducto(nombre, precio) {
+
+            var producto = [{
+                nombre: nombre,
+                precio: precio
+            }];
+
+            guardarCompra(producto);
+
+            alert("¡Gracias por tu compra en Luminaria Joyería!");
+
+            mostrarHistorial();
+
+        }
+
+
+        // Mostrar historial de compras
+
+        function mostrarHistorial() {
+
+            var historial = JSON.parse(localStorage.getItem("misCompras")) || [];
+
+            var contenido = "";
+
+            for (var i = 0; i < historial.length; i++) {
+
+                contenido += "<h3>Compra número " + (i + 1) + "</h3>";
+
+                var total = 0;
+
+                for (var j = 0; j < historial[i].length; j++) {
+
+                    contenido += "<p>" + historial[i][j].nombre +
+                        " - $" + historial[i][j].precio + " MXN</p>";
+
+                    total = total + historial[i][j].precio;
+
+                }
+
+                contenido += "<p><strong>Total: $" +
+                    total.toLocaleString("es-MX") + " MXN</strong></p>";
+
+            }
+
+            if (historial.length == 0) {
+
+                contenido = "<p>Aún no tienes compras realizadas.</p>";
+
+            }
+
+            document.getElementById("historial").innerHTML = contenido;
+
+        }
+
+
+        // Mostrar información al abrir la página
+
+        mostrarCarrito();
+
+        mostrarHistorial();
+
+    </script>
+
+</body>
+
+</html>

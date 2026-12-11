@@ -1,0 +1,434 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Luminaria Joyería | Luxury</title>
+
+    <meta name="description" content="Luminaria joyería, piezas que iluminan tu estilo, momentos que brillan para siempre.">
+    <meta name="keywords" content="joyería, plata, oro, anillos, pulseras, collares, aretes">
+    <meta name="author" content="Luminaria Joyería">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="estilos.css">
+
+    <style>
+
+        /* DISEÑO GENERAL */
+
+        body {
+            background-color: #f8f5ef;
+            color: #4d4035;
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        /* ENCABEZADO */
+
+        header {
+            background-color: #e8dccb;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 45px;
+            color: #92764e;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-style: italic;
+            font-size: 18px;
+        }
+
+        header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            font-weight: normal;
+            margin: 25px;
+        }
+
+        /* MENÚ */
+
+        nav {
+            background-color: #92764e;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #e8dccb;
+        }
+
+        /* IMAGEN PRINCIPAL */
+
+        .imagen-principal {
+            width: 300px;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin: 20px;
+        }
+
+        /* SECCIONES */
+
+        section {
+            background-color: white;
+            margin: 30px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ddd;
+            text-align: center;
+        }
+
+        section h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            color: #92764e;
+            margin-bottom: 25px;
+        }
+
+        /* CATEGORÍAS */
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        ul li {
+            display: inline-block;
+            background-color: #f8f5ef;
+            padding: 15px;
+            margin: 15px;
+            border-radius: 10px;
+            width: 280px;
+            vertical-align: top;
+        }
+
+        ul li p {
+            font-family: 'Playfair Display', serif;
+            font-size: 22px;
+            color: #92764e;
+        }
+
+        ul li img {
+            width: 250px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        /* TABLA DE PRECIOS */
+
+        table {
+            width: 80%;
+            margin: auto;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #c9b99f;
+            padding: 15px;
+        }
+
+        th {
+            background-color: #e8dccb;
+            color: #6f5939;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f8f5ef;
+        }
+
+        /* PIE DE PÁGINA */
+
+        footer {
+            background-color: #92764e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* DISEÑO PARA CELULAR */
+
+        @media screen and (max-width: 600px) {
+
+            header h1 {
+                font-size: 32px;
+            }
+
+            header h2 {
+                font-size: 19px;
+            }
+
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+
+            section {
+                margin: 15px;
+                padding: 15px;
+            }
+
+            ul li {
+                width: 85%;
+            }
+
+            ul li img {
+                max-width: 100%;
+            }
+
+            table {
+                width: 100%;
+            }
+
+            th, td {
+                padding: 8px;
+            }
+
+            .imagen-principal {
+                max-width: 90%;
+            }
+        }
+
+    </style>
+</head>
+/* FORMULARIO DE SUSCRIPCIÓN */
+
+.suscripcion {
+    background-color: #e8dccb;
+    padding: 30px;
+    margin: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.suscripcion h3 {
+    color: #92764e;
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+}
+
+.suscripcion p {
+    font-size: 16px;
+}
+
+.suscripcion input {
+    width: 70%;
+    padding: 12px;
+    border: 1px solid #c9b99f;
+    border-radius: 5px;
+    margin: 10px;
+}
+
+.suscripcion button {
+    background-color: #92764e;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.suscripcion button:hover {
+    background-color: #6f5939;
+}
+
+<body>
+
+    <!-- ENCABEZADO -->
+
+    <header>
+
+        <h1>Luminaria Joyería</h1>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="menu principal .html">Menú principal</a>
+            <a href="todas las joyas .html">Todas las joyas</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+
+        <p>
+            "Luminaria joyería, piezas que iluminan tu estilo,
+            momentos que brillan para siempre"
+        </p>
+
+        <h2>
+            En Luminaria Joyería diseñamos piezas únicas en plata y oro
+            para realzar tu elegancia natural en cada momento especial.
+        </h2>
+
+        <img src="tienda.jpg"
+             alt="Muñeca con pulseras y dijes de plata"
+             class="imagen-principal">
+
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <main>
+
+        <!-- CATEGORÍAS -->
+
+        <section>
+
+            <h3>Nuestras categorías</h3>
+
+            <ul>
+
+                <li>
+                    <p>Pulseras</p>
+
+                    <img src="pulsera charms.webp"
+                         alt="Pulsera artesanal">
+
+                    <p>Diseños elegantes para complementar tu estilo.</p>
+                </li>
+
+                <li>
+                    <p>Anillos</p>
+
+                    <img src="imegen anillo.webp"
+                         alt="Anillo elegante">
+
+                    <p>Detalles delicados que destacan tu belleza.</p>
+                </li>
+
+                <li>
+                    <p>Collares</p>
+
+                    <img src="collar pandora.webp"
+                         alt="Collar fino">
+
+                    <p>Accesorios especiales para cada ocasión.</p>
+                </li>
+
+                <li>
+                    <p>Aretes</p>
+
+                    <img src="aretes pandora.webp"
+                         alt="Par de aretes">
+
+                    <p>Elegancia y brillo en cada detalle.</p>
+                </li>
+
+            </ul>
+
+        </section>
+
+        <!-- LISTA DE PRECIOS -->
+
+        <section>
+
+            <h3>Lista de precios</h3>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Material</th>
+                        <th>Precio</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Anillo</td>
+                        <td>Plata</td>
+                        <td>$300 MXN</td>
+                    </tr>
+
+                    <tr>
+                        <td>Pulsera</td>
+                        <td>Oro</td>
+                        <td>$900 MXN</td>
+                    </tr>
+
+                    <tr>
+                        <td>Collar</td>
+                        <td>Plata</td>
+                        <td>$1,300 MXN</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+    
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer>
+
+        <p>&copy; 2026 Luminaria Joyería. Todos los derechos reservados.</p>
+
+        <p>Elegancia que ilumina cada momento.</p>
+
+    </footer>
+    <!-- SUSCRIPCIÓN -->
+
+<section class="suscripcion">
+
+    <h3>Brilla con Luminaria</h3>
+
+    <p>Suscríbete a nuestro newsletter y recibe</p>
+
+    <h2>10% DE DESCUENTO</h2>
+
+    <p>En tu primera compra. Además, recibe noticias,
+    novedades y promociones exclusivas.</p>
+
+    <form onsubmit="suscripcion(); return false;">
+
+        <input type="email" id="correoSuscripcion"
+        placeholder="Ingresa tu correo electrónico" required>
+
+        <button type="submit">Suscribirme</button>
+
+    </form>
+
+    <p><small>Al suscribirte aceptas recibir novedades y promociones de Luminaria Joyería.</small></p>
+
+</section>
+
+</body>
+
+<script>
+
+    function suscripcion() {
+
+        var correo = document.getElementById("correoSuscripcion").value;
+
+        if (correo == "") {
+            alert("Ingresa tu correo electrónico.");
+        }
+        else {
+            alert("¡Gracias por suscribirte! Usa el código LUMINARIA10 para obtener tu 10% de descuento en tu primera compra.");
+
+            document.getElementById("correoSuscripcion").value = "";
+        }
+
+    }
+
+</script>
+
+</html>
