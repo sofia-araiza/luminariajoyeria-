@@ -8,7 +8,7 @@
 
     <title>Luminaria Joyería | Luxury</title>
 
-    <meta name="description" content="Luminaria joyería, piezas que iluminan tu estilo, momentos que brillan para siempre.">
+    <meta name="description" content="Luminaria Joyería, piezas que iluminan tu estilo, momentos que brillan para siempre.">
     <meta name="keywords" content="joyería, plata, oro, anillos, pulseras, collares, aretes">
     <meta name="author" content="Luminaria Joyería">
 
@@ -152,6 +152,47 @@
             background-color: #f8f5ef;
         }
 
+        /* FORMULARIO DE SUSCRIPCIÓN */
+
+        .suscripcion {
+            background-color: #e8dccb;
+            padding: 30px;
+            margin: 30px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .suscripcion h3 {
+            color: #92764e;
+            font-family: 'Playfair Display', serif;
+            font-size: 30px;
+        }
+
+        .suscripcion p {
+            font-size: 16px;
+        }
+
+        .suscripcion input {
+            width: 70%;
+            padding: 12px;
+            border: 1px solid #c9b99f;
+            border-radius: 5px;
+            margin: 10px;
+        }
+
+        .suscripcion button {
+            background-color: #92764e;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .suscripcion button:hover {
+            background-color: #6f5939;
+        }
+
         /* PIE DE PÁGINA */
 
         footer {
@@ -185,6 +226,7 @@
 
             ul li {
                 width: 85%;
+                box-sizing: border-box;
             }
 
             ul li img {
@@ -201,51 +243,22 @@
 
             .imagen-principal {
                 max-width: 90%;
+                height: auto;
+            }
+
+            .suscripcion {
+                margin: 15px;
+                padding: 20px;
+            }
+
+            .suscripcion input {
+                width: 90%;
+                box-sizing: border-box;
             }
         }
 
     </style>
 </head>
-/* FORMULARIO DE SUSCRIPCIÓN */
-
-.suscripcion {
-    background-color: #e8dccb;
-    padding: 30px;
-    margin: 30px;
-    border-radius: 10px;
-    text-align: center;
-}
-
-.suscripcion h3 {
-    color: #92764e;
-    font-family: 'Playfair Display', serif;
-    font-size: 30px;
-}
-
-.suscripcion p {
-    font-size: 16px;
-}
-
-.suscripcion input {
-    width: 70%;
-    padding: 12px;
-    border: 1px solid #c9b99f;
-    border-radius: 5px;
-    margin: 10px;
-}
-
-.suscripcion button {
-    background-color: #92764e;
-    color: white;
-    padding: 12px 25px;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
-.suscripcion button:hover {
-    background-color: #6f5939;
-}
 
 <body>
 
@@ -292,37 +305,25 @@
 
                 <li>
                     <p>Pulseras</p>
-
-                    <img src="pulsera charms.webp"
-                         alt="Pulsera artesanal">
-
+                    <img src="pulsera charms.webp" alt="Pulsera artesanal">
                     <p>Diseños elegantes para complementar tu estilo.</p>
                 </li>
 
                 <li>
                     <p>Anillos</p>
-
-                    <img src="imegen anillo.webp"
-                         alt="Anillo elegante">
-
+                    <img src="imegen anillo.webp" alt="Anillo elegante">
                     <p>Detalles delicados que destacan tu belleza.</p>
                 </li>
 
                 <li>
                     <p>Collares</p>
-
-                    <img src="collar pandora.webp"
-                         alt="Collar fino">
-
+                    <img src="collar pandora.webp" alt="Collar fino">
                     <p>Accesorios especiales para cada ocasión.</p>
                 </li>
 
                 <li>
                     <p>Aretes</p>
-
-                    <img src="aretes pandora.webp"
-                         alt="Par de aretes">
-
+                    <img src="aretes pandora.webp" alt="Par de aretes">
                     <p>Elegancia y brillo en cada detalle.</p>
                 </li>
 
@@ -372,8 +373,42 @@
 
         </section>
 
+        <!-- SUSCRIPCIÓN -->
+
+        <section class="suscripcion">
+
+            <h3>Brilla con Luminaria</h3>
+
+            <p>Suscríbete a nuestro newsletter y recibe</p>
+
+            <h2>10% DE DESCUENTO</h2>
+
+            <p>
+                En tu primera compra. Además, recibe noticias,
+                novedades y promociones exclusivas.
+            </p>
+
+            <form onsubmit="suscripcion(event)">
+
+                <input type="email"
+                       id="correoSuscripcion"
+                       placeholder="Ingresa tu correo electrónico"
+                       required>
+
+                <button type="submit">Suscribirme</button>
+
+            </form>
+
+            <p>
+                <small>
+                    Al suscribirte aceptas recibir novedades y promociones
+                    de Luminaria Joyería.
+                </small>
+            </p>
+
+        </section>
+
     </main>
-    
 
     <!-- PIE DE PÁGINA -->
 
@@ -384,51 +419,34 @@
         <p>Elegancia que ilumina cada momento.</p>
 
     </footer>
-    <!-- SUSCRIPCIÓN -->
 
-<section class="suscripcion">
+    <!-- JAVASCRIPT -->
 
-    <h3>Brilla con Luminaria</h3>
+    <script>
 
-    <p>Suscríbete a nuestro newsletter y recibe</p>
+        function suscripcion(event) {
 
-    <h2>10% DE DESCUENTO</h2>
+            event.preventDefault();
 
-    <p>En tu primera compra. Además, recibe noticias,
-    novedades y promociones exclusivas.</p>
+            var correo = document.getElementById("correoSuscripcion").value;
 
-    <form onsubmit="suscripcion(); return false;">
+            if (correo == "") {
 
-        <input type="email" id="correoSuscripcion"
-        placeholder="Ingresa tu correo electrónico" required>
+                alert("Ingresa tu correo electrónico.");
 
-        <button type="submit">Suscribirme</button>
+            }
+            else {
 
-    </form>
+                alert("¡Gracias por suscribirte! Usa el código LUMINARIA10 para obtener tu 10% de descuento en tu primera compra.");
 
-    <p><small>Al suscribirte aceptas recibir novedades y promociones de Luminaria Joyería.</small></p>
+                document.getElementById("correoSuscripcion").value = "";
 
-</section>
+            }
+
+        }
+
+    </script>
 
 </body>
-
-<script>
-
-    function suscripcion() {
-
-        var correo = document.getElementById("correoSuscripcion").value;
-
-        if (correo == "") {
-            alert("Ingresa tu correo electrónico.");
-        }
-        else {
-            alert("¡Gracias por suscribirte! Usa el código LUMINARIA10 para obtener tu 10% de descuento en tu primera compra.");
-
-            document.getElementById("correoSuscripcion").value = "";
-        }
-
-    }
-
-</script>
 
 </html>
